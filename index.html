@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Student Attendance Tracker</h1>
+            <p>Manage and track student attendance easily</p>
+        </header>
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="card present-card">
+                <h3>Present</h3>
+                <p id="presentCount">0</p>
+            </div>
+
+            <div class="card absent-card">
+                <h3>Absent</h3>
+                <p id="absentCount">0</p>
+            </div>
+        </section>
+
+        <!-- Add Student -->
+        <section class="form-section">
+            <h2>Add Student</h2>
+
+            <form id="studentForm">
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter student name"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="rollNumber"
+                    placeholder="Enter roll number"
+                    required
+                >
+
+                <button type="submit">Add Student</button>
+            </form>
+        </section>
+
+        <!-- Attendance Table -->
+        <section class="table-section">
+            <h2>Attendance List</h2>
+
+            <div class="date-section">
+                <label for="attendanceDate">Attendance Date:</label>
+                <input type="date" id="attendanceDate">
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll Number</th>
+                            <th>Student Name</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                            <th>Attendance %</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                        <!-- JavaScript displays students here -->
+                    </tbody>
+                </table>
+            </div>
+
+            <button id="saveAttendance" class="save-btn">
+                Save Attendance
+            </button>
+
+            <p id="message"></p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
